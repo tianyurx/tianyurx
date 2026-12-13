@@ -12,7 +12,7 @@ I build two kinds of things: **AI systems that do real work**, and **the checks 
 <a href="https://canvas.playrill.app/#handoff"><img src="agent-canvas.png" alt="Agent Canvas demo showing a release across three branches and a review waiting for an export" width="100%"></a>
 
 **[Agent Canvas](https://github.com/tianyurx/agent-canvas)** · open source · Apache-2.0<br>
-A local desktop app for following one task across branches, chats and files. On macOS, trace a delay in Conductor and check that Codex has the tools to continue Claude Code’s work.
+Hand off work from Claude Code to Codex in Conductor on Mac. Explore [35 harness profiles](https://github.com/tianyurx/agent-canvas/blob/main/docs/HARNESSES.md), including 31 ACP options like Gemini CLI, Copilot CLI and Qwen Code. Run local models with Ollama.
 
 [Take the tour](https://canvas.playrill.app/#handoff) · [Download Early Access](https://canvas.playrill.app/#downloads)<br>
 macOS · Windows · Ubuntu

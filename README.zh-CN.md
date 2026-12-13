@@ -12,7 +12,7 @@
 <a href="https://canvas.playrill.app/zh.html#handoff"><img src="agent-canvas.png" alt="Agent Canvas 演示画面，发布任务跨越三个分支，评审正在等待导出结果" width="100%"></a>
 
 **[Agent Canvas](https://github.com/tianyurx/agent-canvas)** · 开源 · Apache-2.0<br>
-用一张本地画布跟进同一项任务的分支、会话和共享文件。在 Mac 上，你可以查出 Conductor 里的发布任务在等谁，核对 Codex 需要的工具，再把 Claude Code 的工作交给它。
+在 Mac 上跟进 Conductor 里的任务，让 Codex 接手 Claude Code 的工作。[35 个 Harness 启动配置](https://github.com/tianyurx/agent-canvas/blob/main/docs/HARNESSES.zh-CN.md)中有 31 个使用 ACP，包括 Gemini CLI、Copilot CLI 和 Qwen Code。也能用 Ollama 运行本地模型。
 
 [三步导览](https://canvas.playrill.app/zh.html#handoff) · [下载抢先体验版](https://canvas.playrill.app/zh.html#downloads)<br>
 macOS · Windows · Ubuntu
