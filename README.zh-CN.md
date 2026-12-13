@@ -9,42 +9,21 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/tianyurx/goalkernel"><img src="goalkernel-cover.jpg" alt="GoalKernel" width="100%"></a>
+<a href="https://canvas.playrill.app/zh.html#handoff"><img src="agent-canvas.png" alt="Agent Canvas 演示画面，发布任务跨越三个分支，评审正在等待导出结果" width="100%"></a>
 
-**[GoalKernel](https://github.com/tianyurx/goalkernel)** · 开源 · Apache-2.0<br>
-让 AI 改进造东西的 AI。你只定目标、预算和规则；智能体自己分工、选模型、设计下一代系统，每一代都要在没见过的封存任务上独立评测，更好才晋级。
+**[Agent Canvas](https://github.com/tianyurx/agent-canvas)** · 开源 · Apache-2.0<br>
+用一张本地画布跟进同一项任务的分支、会话和共享文件。在 Mac 上，你可以查出 Conductor 里的发布任务在等谁，核对 Codex 需要的工具，再把 Claude Code 的工作交给它。
 
-**可跑：** `npm run demo` 零凭据离线演示，CI 每次提交都跑。开发集初步结果：合格游戏 0 → 7/8，平均质量 34 → 98（[数据与说明](https://github.com/tianyurx/goalkernel#results-so-far-preliminary)）。
+[三步导览](https://canvas.playrill.app/zh.html#handoff) · [下载抢先体验版](https://canvas.playrill.app/zh.html#downloads)<br>
+macOS · Windows · Ubuntu
 </td>
 <td width="50%" valign="top">
 <a href="https://playrill.app/?utm_source=github&utm_medium=profile&utm_campaign=readme"><img src="playrill-cover.jpg" alt="Playrill" width="100%"></a>
 
 **[Playrill](https://playrill.app/?utm_source=github&utm_medium=profile&utm_campaign=readme)** · 即点即玩的小游戏<br>
-原创小游戏、测评和故事，刷一下就玩一局，浏览器里打开就能玩。GoalKernel 的第一个落地领域：用 AI 更快、更便宜地做出好玩的游戏。
+原创小游戏、测评和互动故事。在浏览器里滑到喜欢的内容，点一下就能玩。我用这些作品检验 AI 能否缩短开发时间、降低成本，同时保留游戏的乐趣。
 
-**可玩：** [playrill.app](https://playrill.app/?utm_source=github&utm_medium=profile&utm_campaign=readme) 网页版直接打开；产品代码私有。
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/user-attachments/assets/c25a7297-7f43-49b3-a64b-29fb56cd83fa"><img src="opswitness-cover.jpg" alt="OpsWitness" width="100%"></a>
-
-**OpsWitness** · AI 工作台 · Creator & maintainer<br>
-从目标、审批到执行与证据；负责产品、系统架构、运行时集成和验证。
-
-[▶ 30 秒 Demo](https://github.com/user-attachments/assets/c25a7297-7f43-49b3-a64b-29fb56cd83fa) · [测试版 Release](https://github.com/opswitness/opswitness/releases/tag/v0.1.0-alpha.1) · [源码与验证](https://github.com/opswitness/opswitness/tree/main/examples/showcase)
-
-**可试：** macOS 14+ / Apple Silicon 的 alpha.1 封闭测试构建，未公证；开发界面与下载版能力分开说明。
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/user-attachments/assets/76f77e46-9212-4272-99f8-a0d4b851fbde"><img src="xiaoman-cover.jpg" alt="小满" width="100%"></a>
-
-**小满** · SwiftUI 个人助理 · Creator & developer<br>
-对话交办、主动简报、用户确认；SwiftUI + Python / FastAPI。
-
-[▶ 75 秒 Demo](https://github.com/user-attachments/assets/76f77e46-9212-4272-99f8-a0d4b851fbde) · [演示范围与说明](https://github.com/tianyurx/tianyurx/blob/main/DEMO-NOTES.md#xiaoman)
-
-**可看：** 假数据模拟器截图导览；开发 MVP，源码私有，尚无公开安装包。真机与真实账户验收仍在推进。
+[在线体验](https://playrill.app/?utm_source=github&utm_medium=profile&utm_campaign=readme) · 无需安装 · 产品代码私有
 </td>
 </tr>
 </table>
@@ -53,7 +32,10 @@
 
 | 项目 | 做什么 | 现在能做什么 |
 |---|---|---|
+| **[GoalKernel](https://github.com/tianyurx/goalkernel)** | 为 Playrill 开发游戏的智能体系统。按目标和预算分工、选模型，用未见过的任务检验每一代改进。 | Apache-2.0 开源。运行 `npm run demo` 可离线体验，无需密钥。[开发集初步结果及限制](https://github.com/tianyurx/goalkernel#results-so-far-preliminary) |
+| **OpsWitness** | 我创建并维护的 AI 工作台，串联目标、审批、执行记录和验收证据。 | [观看演示](https://github.com/user-attachments/assets/c25a7297-7f43-49b3-a64b-29fb56cd83fa) · [源码与验证](https://github.com/opswitness/opswitness/tree/main/examples/showcase) · [封闭测试版](https://github.com/opswitness/opswitness/releases/tag/v0.1.0-alpha.1) 仅限 Apple 芯片 Mac（macOS 14+），未公证。 |
+| **小满 Xiaoman** | 用 SwiftUI 和 FastAPI 开发的个人助理，支持对话交办、主动简报和设备操作确认。 | [75 秒演示](https://github.com/user-attachments/assets/76f77e46-9212-4272-99f8-a0d4b851fbde) · [演示说明](https://github.com/tianyurx/tianyurx/blob/main/DEMO-NOTES.md#xiaoman)。使用模拟器和演示数据，源码私有，尚未开放安装。 |
 | **[Telegram Intelligence](https://github.com/tianyurx/telegram-intel-pipeline)** | 多源采集、带来源的分析、分主题简报 | [30 秒运行](https://github.com/tianyurx/telegram-intel-pipeline#30-秒运行)：零凭据合成数据回放，11 项测试；[示例简报](https://github.com/tianyurx/telegram-intel-pipeline/blob/main/digest.md)。生产集成私有 |
 | **[Supertrend：市场上涨还是择时？](https://github.com/tianyurx/supertrend-attribution)** | 量化研究工程：公开数据、风险对照、成本与样本外结果 | 10 项测试，可复现 |
 
-<sub>两段 Demo 均为界面截图导览。使用 AI 辅助开发，并通过规格、代码审阅、测试和人工验证确认行为。</sub>
+<sub>OpsWitness 和小满的视频均为界面截图导览，配有中文解说。使用 AI 辅助开发，并通过规格、代码审阅、测试和人工验证确认行为。</sub>
