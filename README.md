@@ -4,7 +4,7 @@
 
 <p align="center"><b>English</b> · <a href="https://github.com/tianyurx/tianyurx/blob/main/README.zh-CN.md">中文</a></p>
 
-I build two kinds of things: **AI systems that do real work**, and **the checks that prove the work was done well**. Each project below says plainly how much of it you can see, run or play today.
+I’m James (Tianyu) Zhou. I build open-source tools for developers who work with several AI agents. My current focus is **Agent Canvas**, a desktop app for following a task across branches, chats and shared files.
 
 <table>
 <tr>
@@ -15,7 +15,8 @@ I build two kinds of things: **AI systems that do real work**, and **the checks 
 Hand off work from Claude Code to Codex in Conductor on Mac. Explore [35 harness profiles](https://github.com/tianyurx/agent-canvas/blob/main/docs/HARNESSES.md), including 31 ACP options like Gemini CLI, Copilot CLI and Qwen Code. Run local models with Ollama.
 
 [Take the tour](https://canvas.playrill.app/#handoff) · [Download Early Access](https://canvas.playrill.app/#downloads)<br>
-macOS · Windows · Ubuntu
+macOS · Windows · Ubuntu<br>
+[8 tutorials](https://github.com/tianyurx/agent-canvas/blob/main/docs/tutorials/README.md) · [Discussions](https://github.com/tianyurx/agent-canvas/discussions/7) · [Demos on X](https://x.com/opswitness/status/2132248517976744011) · [Discord](https://discord.gg/HWZ74q8RAe)
 </td>
 <td width="50%" valign="top">
 <a href="https://playrill.app/?utm_source=github&utm_medium=profile&utm_campaign=readme"><img src="playrill-cover-en.jpg" alt="Playrill" width="100%"></a>

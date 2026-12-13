@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://github.com/tianyurx">English</a> · <b>中文</b></p>
 
-我做两类东西：**会自己干活的 AI 系统**，以及**证明它真的干好了的验证流程**。下面每个项目都写明了现在能看、能跑到什么程度。
+我是 James（Tianyu）Zhou，主要为同时使用多个 AI Agent 的开发者做开源工具。我目前专注于 **Agent Canvas**，让你在一张桌面画布上跟进同一项任务的分支、对话和共享文件。
 
 <table>
 <tr>
@@ -15,7 +15,8 @@
 在 Mac 上跟进 Conductor 里的任务，让 Codex 接手 Claude Code 的工作。[35 个 Harness 启动配置](https://github.com/tianyurx/agent-canvas/blob/main/docs/HARNESSES.zh-CN.md)中有 31 个使用 ACP，包括 Gemini CLI、Copilot CLI 和 Qwen Code。也能用 Ollama 运行本地模型。
 
 [三步导览](https://canvas.playrill.app/zh.html#handoff) · [下载抢先体验版](https://canvas.playrill.app/zh.html#downloads)<br>
-macOS · Windows · Ubuntu
+macOS · Windows · Ubuntu<br>
+[8 篇教程](https://github.com/tianyurx/agent-canvas/blob/main/docs/tutorials/README.zh-CN.md) · [社区讨论](https://github.com/tianyurx/agent-canvas/discussions/7) · [X 图解](https://x.com/opswitness/status/2132248517976744011) · [Discord](https://discord.gg/HWZ74q8RAe)
 </td>
 <td width="50%" valign="top">
 <a href="https://playrill.app/?utm_source=github&utm_medium=profile&utm_campaign=readme"><img src="playrill-cover.jpg" alt="Playrill" width="100%"></a>
