@@ -9,12 +9,12 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://canvas.playrill.app/zh.html#handoff"><img src="agent-canvas.png" alt="Agent Canvas 演示画面，发布任务跨越三个分支，评审正在等待导出结果" width="100%"></a>
+<a href="https://canvas.playrill.app/zh.html?utm_source=github&amp;utm_campaign=profile#demo"><img src="agent-canvas.png" alt="Agent Canvas 演示画面，发布任务跨越三个分支，评审正在等待导出结果" width="100%"></a>
 
 **[Agent Canvas](https://github.com/tianyurx/agent-canvas)** · 开源 · Apache-2.0<br>
 在 Mac 上跟进 Conductor 里的任务，让 Codex 接手 Claude Code 的工作。[35 个 Harness 启动配置](https://github.com/tianyurx/agent-canvas/blob/main/docs/HARNESSES.zh-CN.md)中有 31 个使用 ACP，包括 Gemini CLI、Copilot CLI 和 Qwen Code。也能用 Ollama 运行本地模型。
 
-[三步导览](https://canvas.playrill.app/zh.html#handoff) · [下载抢先体验版](https://canvas.playrill.app/zh.html#downloads)<br>
+[免安装试一次交接](https://canvas.playrill.app/zh.html?utm_source=github&utm_campaign=profile#demo) · [截图导览](https://canvas.playrill.app/zh.html?utm_source=github&utm_campaign=profile#handoff) · [下载抢先体验版](https://canvas.playrill.app/zh.html?utm_source=github&utm_campaign=profile#downloads)<br>
 macOS · Windows · Ubuntu<br>
 [8 篇教程](https://github.com/tianyurx/agent-canvas/blob/main/docs/tutorials/README.zh-CN.md) · [社区讨论](https://github.com/tianyurx/agent-canvas/discussions/7) · [X 图解](https://x.com/opswitness/status/2132248517976744011) · [Discord](https://discord.gg/HWZ74q8RAe)
 </td>

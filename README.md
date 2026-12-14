@@ -9,12 +9,12 @@ I’m James (Tianyu) Zhou. I build open-source tools for developers who work wit
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://canvas.playrill.app/#handoff"><img src="agent-canvas.png" alt="Agent Canvas demo showing a release across three branches and a review waiting for an export" width="100%"></a>
+<a href="https://canvas.playrill.app/?utm_source=github&amp;utm_campaign=profile#demo"><img src="agent-canvas.png" alt="Agent Canvas demo showing a release across three branches and a review waiting for an export" width="100%"></a>
 
 **[Agent Canvas](https://github.com/tianyurx/agent-canvas)** · open source · Apache-2.0<br>
 Hand off work from Claude Code to Codex in Conductor on Mac. Explore [35 harness profiles](https://github.com/tianyurx/agent-canvas/blob/main/docs/HARNESSES.md), including 31 ACP options like Gemini CLI, Copilot CLI and Qwen Code. Run local models with Ollama.
 
-[Take the tour](https://canvas.playrill.app/#handoff) · [Download Early Access](https://canvas.playrill.app/#downloads)<br>
+[Try a handoff](https://canvas.playrill.app/?utm_source=github&utm_campaign=profile#demo) · [Tour](https://canvas.playrill.app/?utm_source=github&utm_campaign=profile#handoff) · [Download Early Access](https://canvas.playrill.app/?utm_source=github&utm_campaign=profile#downloads)<br>
 macOS · Windows · Ubuntu<br>
 [8 tutorials](https://github.com/tianyurx/agent-canvas/blob/main/docs/tutorials/README.md) · [Discussions](https://github.com/tianyurx/agent-canvas/discussions/7) · [Demos on X](https://x.com/opswitness/status/2132248517976744011) · [Discord](https://discord.gg/HWZ74q8RAe)
 </td>
