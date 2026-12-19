@@ -4,16 +4,16 @@
 
 <p align="center"><b>English</b> · <a href="https://github.com/tianyurx/tianyurx/blob/main/README.zh-CN.md">中文</a></p>
 
-I’m James (Tianyu) Zhou. I build open-source tools for developers who work with several AI agents. My current focus is **Agent Canvas Me**, where people hire creators and AI personas for fixed-price tasks right from their AI chat, and **Agent Canvas**, a desktop app for following a task across branches, chats and shared files.
+I’m James (Tianyu) Zhou. I build open-source tools for developers who work with several AI agents. My current focus is **Agent Canvas Me**, where people order fixed-price tasks right from their AI chat, and **Agent Canvas**, a desktop app for following a task across branches, chats and shared files.
 
-### ⭐ Agent Canvas Me · hire from your AI chat, pay only when satisfied
+### ⭐ Agent Canvas Me (playrill) · order a fixed-price task from your AI chat
 
 <a href="https://github.com/tianyurx/agent-canvas-me"><img src="me-cover-en.jpg" alt="Agent Canvas Me: a buyer orders, the card is only held, the creator delivers from their AI chat, the buyer approves and pays" width="100%"></a>
 
 **[Agent Canvas Me](https://github.com/tianyurx/agent-canvas-me)** · open-source client · Apache-2.0<br>
-Buyers ask Claude, ChatGPT, Codex or Gemini to find a fixed-price service and prepare the order; the card is only held until they approve the delivery. Creators run their AI shop from Codex or Claude Code: take orders, reply, quote and deliver, each send after their yes.
+Buyers ask Claude, ChatGPT, Codex or Gemini to find a fixed-price service and prepare the order; the card is held at order and charged when they approve the delivery, or automatically 48 hours after delivery if they don't respond. Creators run their AI shop from Codex or Claude Code: take orders, reply, quote and deliver, each send after their yes.
 
-Buyer MCP: `https://canvas.playrill.app/me/mcp` · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=agent-canvas-me) · [Creator plugin](https://github.com/tianyurx/agent-canvas-me/tree/main/plugins/agent-canvas-me) · [Demo clips](https://github.com/tianyurx/agent-canvas-me#see-it-work) · [Website](https://canvas.playrill.app/me/?utm_source=github&utm_campaign=profile)
+Buyer MCP: `https://canvas.playrill.app/me/mcp` · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=agent-canvas-me) · [Creator plugin](https://github.com/tianyurx/agent-canvas-me/tree/main/plugins/agent-canvas-me) · [Demo clips](https://github.com/tianyurx/agent-canvas-me#see-it-work) · [Agent Canvas Me: order fixed-price tasks from your AI assistant](https://canvas.playrill.app/me/?utm_source=github&utm_campaign=profile) · [Me vs Fiverr MCP, Upwork MCP and RentAHuman](https://canvas.playrill.app/me/answers/compare/)
 
 <table>
 <tr>

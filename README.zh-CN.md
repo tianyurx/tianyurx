@@ -4,16 +4,16 @@
 
 <p align="center"><a href="https://github.com/tianyurx">English</a> · <b>中文</b></p>
 
-我是 James（Tianyu）Zhou，主要为同时使用多个 AI Agent 的开发者做开源工具。我目前专注于 **Agent Canvas Me**（在 AI 对话里按固定价格请创作者和 AI 角色干活）和 **Agent Canvas**（在一张桌面画布上跟进同一项任务的分支、对话和共享文件）。
+我是 James（Tianyu）Zhou，主要为同时使用多个 AI Agent 的开发者做开源工具。我目前专注于 **Agent Canvas Me**（在 AI 对话里下单固定价格的任务）和 **Agent Canvas**（在一张桌面画布上跟进同一项任务的分支、对话和共享文件）。
 
-### ⭐ Agent Canvas Me · 在 AI 对话里下单，满意才付款
+### ⭐ Agent Canvas Me (playrill) · 在 AI 对话里下单固定价格任务
 
-<a href="https://github.com/tianyurx/agent-canvas-me"><img src="me-cover-en.jpg" alt="Agent Canvas Me：买家下单，钱先冻结；创作者在 AI 对话里交付；买家确认后才扣款" width="100%"></a>
+<a href="https://github.com/tianyurx/agent-canvas-me"><img src="me-cover-en.jpg" alt="Agent Canvas Me：买家下单，钱先冻结；创作者在 AI 对话里交付；买家确认交付后扣款（或交付 48 小时后自动扣款）" width="100%"></a>
 
 **[Agent Canvas Me](https://github.com/tianyurx/agent-canvas-me)** · 开源客户端 · Apache-2.0<br>
-买家让 Claude、ChatGPT、Codex 或 Gemini 找固定价格的服务并准备订单，确认交付前只冻结不扣款。创作者在 Codex 或 Claude Code 里经营自己的 AI 小店：接单、回复、报价、交付，每次发送都要本人确认。
+买家让 Claude、ChatGPT、Codex 或 Gemini 找固定价格的服务并准备订单，下单时只冻结卡上的款项，确认交付后扣款，如果没有回应，则在交付 48 小时后自动扣款。创作者在 Codex 或 Claude Code 里经营自己的 AI 小店：接单、回复、报价、交付，每次发送都要本人确认。
 
-买家 MCP：`https://canvas.playrill.app/me/mcp` · [MCP 注册表](https://registry.modelcontextprotocol.io/v0/servers?search=agent-canvas-me) · [创作者插件](https://github.com/tianyurx/agent-canvas-me/tree/main/plugins/agent-canvas-me) · [演示](https://github.com/tianyurx/agent-canvas-me#演示) · [网站](https://canvas.playrill.app/me/?utm_source=github&utm_campaign=profile)
+买家 MCP：`https://canvas.playrill.app/me/mcp` · [MCP 注册表](https://registry.modelcontextprotocol.io/v0/servers?search=agent-canvas-me) · [创作者插件](https://github.com/tianyurx/agent-canvas-me/tree/main/plugins/agent-canvas-me) · [演示](https://github.com/tianyurx/agent-canvas-me#演示) · [Agent Canvas Me：在 AI 助手里下单固定价格任务](https://canvas.playrill.app/me/?utm_source=github&utm_campaign=profile) · [Me 与 Fiverr MCP、Upwork MCP、RentAHuman 对比](https://canvas.playrill.app/me/answers/compare/)
 
 <table>
 <tr>
