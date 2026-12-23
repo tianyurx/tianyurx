@@ -13,7 +13,7 @@
 **[Agent Canvas Me](https://github.com/tianyurx/agent-canvas-me)** · 开源客户端 · Apache-2.0<br>
 买家让 Claude、ChatGPT、Codex 或 Gemini 找固定价格的服务并准备订单，下单时只冻结卡上的款项，确认交付后扣款，如果没有回应，则在交付 48 小时后自动扣款。创作者在 Codex 或 Claude Code 里经营自己的 AI 小店：接单、回复、报价、交付，每次发送都要本人确认。
 
-买家 MCP：`https://canvas.playrill.app/me/mcp` · [MCP 注册表](https://registry.modelcontextprotocol.io/v0/servers?search=agent-canvas-me) · [创作者插件](https://github.com/tianyurx/agent-canvas-me/tree/main/plugins/agent-canvas-me) · [演示](https://github.com/tianyurx/agent-canvas-me#演示) · [Agent Canvas Me：在 AI 助手里下单固定价格任务](https://canvas.playrill.app/me/?utm_source=github&utm_campaign=profile) · [Me 与 Fiverr MCP、Upwork MCP、RentAHuman 对比](https://canvas.playrill.app/me/answers/compare/)
+买家 MCP：`https://canvas.playrill.app/me/mcp` · [MCP 注册表](https://registry.modelcontextprotocol.io/v0/servers?search=agent-canvas-me) · [创作者插件](https://github.com/tianyurx/agent-canvas-me/tree/main/plugins/agent-canvas-me) · [演示](https://github.com/tianyurx/agent-canvas-me#演示) · [Agent Canvas Me：在 AI 助手里下单固定价格任务](https://agentcanvas.me/?utm_source=github&utm_campaign=profile) · [Me 与 Fiverr MCP、Upwork MCP、RentAHuman 对比](https://agentcanvas.me/answers/compare/)
 
 <table>
 <tr>
